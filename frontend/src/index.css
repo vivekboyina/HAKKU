@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Inter', 'Noto Sans Telugu', system-ui, sans-serif;
+    background: #0F172A;
+    color: #F8FAFC;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #1E293B;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #64748B;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-hakku-slate/80 backdrop-blur-xl border border-hakku-border/50 rounded-2xl;
+  }
+  
+  .glass-card-hover {
+    @apply glass-card hover:border-hakku-accent/30 hover:shadow-lg hover:shadow-hakku-accent/5 transition-all duration-300;
+  }
+  
+  .accent-gradient {
+    background: linear-gradient(135deg, #F59E0B, #FBBF24, #F59E0B);
+  }
+  
+  .accent-text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #F59E0B, #FCD34D);
+  }
+  
+  .emerald-badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium bg-hakku-emerald/15 text-hakku-emerald border border-hakku-emerald/20;
+  }
+  
+  .stage-pill {
+    @apply px-4 py-2 rounded-full text-sm font-semibold transition-all duration-300 cursor-pointer select-none;
+  }
+  
+  .stage-pill-active {
+    @apply stage-pill shadow-lg;
+  }
+  
+  .mic-button {
+    @apply relative w-24 h-24 rounded-full flex items-center justify-center transition-all duration-300 cursor-pointer select-none;
+    background: linear-gradient(145deg, #F59E0B, #D97706);
+    box-shadow: 0 0 40px rgba(245, 158, 11, 0.3), 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  
+  .mic-button:hover {
+    box-shadow: 0 0 60px rgba(245, 158, 11, 0.4), 0 8px 40px rgba(0, 0, 0, 0.4);
+    transform: scale(1.05);
+  }
+  
+  .mic-button.listening {
+    animation: pulse-glow 1.5s ease-in-out infinite;
+    box-shadow: 0 0 80px rgba(245, 158, 11, 0.5), 0 8px 40px rgba(0, 0, 0, 0.4);
+  }
+  
+  .mic-ring {
+    @apply absolute inset-0 rounded-full border-2 border-hakku-accent/40;
+  }
+  
+  .mic-ring.listening {
+    animation: pulse-ring 1.5s ease-in-out infinite;
+  }
+  
+  .chip {
+    @apply px-4 py-2.5 rounded-xl text-sm font-medium cursor-pointer select-none transition-all duration-200 border;
+  }
+  
+  .chip-primary {
+    @apply chip bg-hakku-accent/10 border-hakku-accent/30 text-hakku-accent hover:bg-hakku-accent/20 hover:border-hakku-accent/50;
+  }
+  
+  .chip-secondary {
+    @apply chip bg-hakku-slate border-hakku-border text-hakku-text-secondary hover:bg-hakku-border/50 hover:text-hakku-text;
+  }
+  
+  .response-card {
+    @apply glass-card p-5 animate-slide-up;
+  }
+  
+  .tab-btn {
+    @apply px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200;
+  }
+  
+  .tab-btn-active {
+    @apply tab-btn bg-hakku-accent/15 text-hakku-accent;
+  }
+  
+  .tab-btn-inactive {
+    @apply tab-btn text-hakku-text-muted hover:text-hakku-text hover:bg-hakku-slate;
+  }
+  
+  .waveform-bar {
+    @apply w-1 bg-hakku-accent rounded-full transition-all duration-100;
+    animation: wave 1s ease-in-out infinite;
+  }
+  
+  .source-badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-hakku-emerald/10 text-hakku-emerald/90 border border-hakku-emerald/15;
+  }
+  
+  .checklist-item {
+    @apply flex items-start gap-3 p-3 rounded-xl transition-all duration-200 hover:bg-white/5;
+  }
+  
+  .checklist-checkbox {
+    @apply w-5 h-5 rounded-md border-2 border-hakku-border flex-shrink-0 cursor-pointer transition-all duration-200 flex items-center justify-center mt-0.5;
+  }
+  
+  .checklist-checkbox.checked {
+    @apply bg-hakku-emerald border-hakku-emerald;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 40px rgba(245, 158, 11, 0.3), 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 80px rgba(245, 158, 11, 0.5), 0 8px 40px rgba(0, 0, 0, 0.4);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(245, 158, 11, 0.08) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+.avatar { width:2rem;height:2rem;padding:.45rem;border-radius:.7rem;flex-shrink:0 }
+.chat-layout { height:calc(100vh - 7rem);height:calc(100dvh - 7rem);min-height:18rem }
+details select {background:#1e293b;color:#f8fafc;border:1px solid #475569;border-radius:.6rem;padding:.45rem}
+:focus-visible {outline:2px solid #fbbf24;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+@media print {header,nav,.no-print,button,select{display:none!important}}
+
+.answer > div > * + *, .answer blockquote p + p { margin-top: .6rem }
+.answer :is(h1,h2,h3,h4,h5,h6) { font-weight: 700; color: #fde68a; margin-top: .8rem }
+.answer ul, .answer ol { padding-inline-start: 1.5rem }
+.answer ul { list-style: disc }
+.answer ol { list-style: decimal }
+.answer blockquote, .answer aside { border-inline-start: 2px solid #ad8847; padding-inline-start: .75rem; margin-top: .75rem }
+.answer a { color: #fcd34d; text-decoration: underline; overflow-wrap: anywhere }
+.answer pre, .answer table { display: block; overflow-x: auto; max-width: 100% }
+.answer pre { background: #101722; padding: .65rem; border-radius: .4rem }
+.answer td, .answer th { border: 1px solid #455166; padding: .3rem .5rem; text-align: start }

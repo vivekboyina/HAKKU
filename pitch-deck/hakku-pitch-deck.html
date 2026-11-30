@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>HAKKU — Pitch Deck</title>
+<style>
+@page { size: 13.333in 7.5in; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #020617; font-family: 'Segoe UI', system-ui, 'Noto Sans Telugu', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 13.333in; height: 7.5in; padding: .7in .8in; background: #0F172A; color: #e2e8f0; page-break-after: always; break-after: page; overflow: hidden; display: flex; flex-direction: column; position: relative; margin: 0 auto; }
+.slide:last-child { page-break-after: auto; break-after: auto; }
+@media screen { .slide { margin: 20px auto; border: 1px solid #1e293b; } }
+.tag { color: #F59E0B; font-size: 14px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; margin-bottom: 10px; }
+h1 { font-size: 72px; color: #F59E0B; letter-spacing: .04em; }
+h2 { font-size: 40px; color: #f8fafc; margin-bottom: 22px; }
+p, li { font-size: 21px; line-height: 1.5; color: #cbd5e1; }
+ul { padding-left: 26px; } li { margin-bottom: 9px; }
+.grid { display: grid; gap: 18px; flex: 1; align-content: start; } .g2 { grid-template-columns: 1fr 1fr; } .g3 { grid-template-columns: 1fr 1fr 1fr; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 18px 22px; }
+.card h3 { color: #F59E0B; font-size: 22px; margin-bottom: 8px; } .card p, .card li { font-size: 18px; }
+.ok { color: #10B981; font-weight: 700; } .road { color: #F59E0B; font-weight: 700; }
+.foot { position: absolute; bottom: .3in; left: .8in; right: .8in; font-size: 12px; color: #64748b; display: flex; justify-content: space-between; }
+.big { font-size: 28px; color: #f8fafc; line-height: 1.4; }
+</style></head><body>
+
+<section class="slide"><div class="tag">Scaler × Wispr Flow Hackathon 2026 · Round 2 · Everyday access for all</div>
+<div style="margin-top:1.1in"><h1>HAKKU <span style="font-size:36px;color:#94a3b8">హక్కు</span></h1>
+<p class="big" style="margin-top:14px">Your personal rights &amp; legal-awareness assistant — by voice.</p>
+<p style="margin-top:26px;font-size:26px;color:#F59E0B">Before you decide. While you act. When something goes wrong.</p>
+<p style="margin-top:30px">English · తెలుగు · Telugu-English (Tanglish)</p></div>
+<div class="foot"><span>Voice-first prototype · local demo</span><span>1 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Problem</div><h2>Most people learn their rights after something goes wrong</h2>
+<div class="grid g3">
+<div class="card"><h3>Before</h3><p>Buying a car, renting, taking a loan — hidden charges and missing documents surface only after payment.</p></div>
+<div class="card"><h3>During</h3><p>At a police station or a dealership, people don't know what they are entitled to ask for, in that moment.</p></div>
+<div class="card"><h3>After</h3><p>Fake goods, refused refunds, withheld salary — people don't know the first step or how to write a complaint.</p></div></div>
+<p style="margin-top:20px">Legal text is in English and dense. Many people are more comfortable speaking Telugu or mixing Telugu and English than reading statutes.</p>
+<div class="foot"><span>HAKKU</span><span>2 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Users</div><h2>Who HAKKU is for</h2>
+<div class="grid g2">
+<div class="card"><h3>First-time car buyer</h3><p>Standing outside a showroom, wants a quick spoken checklist: charges, forms, questions to ask.</p></div>
+<div class="card"><h3>Family of an arrested person</h3><p>Anxious, short on time, needs calm and clear steps and the free legal-aid number.</p></div>
+<div class="card"><h3>Consumer cheated on a purchase</h3><p>Needs evidence checklist and a ready complaint letter in English or Telugu.</p></div>
+<div class="card"><h3>Anyone who prefers speaking to reading</h3><p>Telugu, English or Tanglish — speak naturally, hear a short answer back.</p></div></div>
+<div class="foot"><span>HAKKU</span><span>3 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Solution</div><h2>Voice in → clarifying question → action plan → voice out</h2>
+<div class="grid g3">
+<div class="card"><h3>BEFORE · Buying a car</h3><ul><li>Hidden charges &amp; unfair trade alerts</li><li>Form 20 / 21 / 22 (+ Form 34 for loans)</li><li>Dealer questions &amp; PDI checklist</li></ul></div>
+<div class="card"><h3>DURING · Police arrest</h3><ul><li>BNSS, 2023 §47, §48, §38, §58</li><li>Article 22(2)</li><li>Family steps · NALSA 15100</li></ul></div>
+<div class="card"><h3>AFTER · Fake phone</h3><ul><li>Consumer Protection Act, 2019 §2(47), §2(10)</li><li>Evidence checklist</li><li>EN/TE complaint draft · 1915 · e-Jagriti</li></ul></div></div>
+<p style="margin-top:16px">Guide entries distinguish <span class="ok">Statutory Requirement</span> or <span class="road">Practical Precaution</span>.</p>
+<div class="foot"><span>HAKKU</span><span>4 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Voice UX</div><h2>Speak or type your situation</h2>
+<div class="grid g2">
+<div class="card"><h3>Listening</h3><ul><li>Browser Web Speech API (en-IN, te-IN)</li><li>Optional Groq Whisper transcription</li><li>Live transcript + waveform</li></ul></div>
+<div class="card"><h3>Speaking</h3><ul><li>Read answers aloud with a device voice</li><li>Voice output toggle</li><li>Full details stay on screen</li></ul></div>
+<div class="card"><h3>Noise &amp; accents</h3><ul><li>Microphone errors leave text input available</li></ul></div>
+<div class="card"><h3>No mic? No problem</h3><ul><li>5 one-click voice samples run the exact same pipeline</li></ul></div></div>
+<div class="foot"><span>HAKKU</span><span>5 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Honest scope</div><h2>Built in Round 2 vs planned roadmap</h2>
+<div class="grid g2">
+<div class="card"><h3 class="ok">✔ Implemented</h3><ul><li>Voice in/out in EN, TE, Tanglish</li><li>Contextual conversations across rights topics</li><li>Three self-guided tools with official source links</li><li>Editable EN/TE complaint draft</li><li>Python backend with configurable AI provider</li></ul></div>
+<div class="card"><h3 class="road">➜ Roadmap (not built)</h3><ul><li>Additional reviewed self-guided resources</li><li>More languages, offline voice</li><li>Advocate / legal-aid handoff</li><li>Expert-reviewed content pipeline</li><li>WhatsApp / phone access</li></ul></div></div>
+<div class="foot"><span>We do not claim to be the first of anything — only a working prototype.</span><span>6 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Dependencies</div><h2>What HAKKU depends on — and what happens if it fails</h2>
+<div class="grid g2">
+<div class="card"><h3>Browser speech APIs</h3><p>Chrome / Edge recommended. Telugu voice quality depends on the device. Fallback: tap chips and samples; answers always shown as text.</p></div>
+<div class="card"><h3>Reference guides</h3><p>One JSON file of Acts, sections and portals. Needs expert review before wider launch; laws can change.</p></div>
+<div class="card"><h3>Local demonstration</h3><p>One Python process serves the UI and API. Conversations expire after two hours of inactivity.</p></div>
+<div class="card"><h3>Chat provider</h3><p>Open-ended chat needs a configured model. The checklists and complaint template can be used without a key.</p></div></div>
+<div class="foot"><span>HAKKU</span><span>7 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Launch plan</div><h2>From prototype to public, in careful steps</h2>
+<div class="grid g3">
+<div class="card"><h3>Now</h3><ul><li>Downloadable source and buildable frontend</li><li>Demo video</li><li>Collect feedback on voice quality</li></ul></div>
+<div class="card"><h3>Next 4–8 weeks</h3><ul><li>Have an advocate review all content</li><li>Test with Telugu speakers on real phones</li><li>Add 2–3 more BEFORE topics</li></ul></div>
+<div class="card"><h3>Later</h3><ul><li>Legal-aid &amp; advocate partnerships</li><li>WhatsApp / voice-call channel</li><li>More languages</li></ul></div></div>
+<div class="foot"><span>Timeline is a plan, not a commitment.</span><span>8 / 9</span></div></section>
+
+<section class="slide"><div class="tag">Safety &amp; close</div><h2>Awareness, not representation</h2>
+<ul><li>HAKKU is <b>not a lawyer</b> and never guarantees legal or refund outcomes.</li>
+<li>Check legal references against official portals: indiacode.nic.in · parivahan.gov.in · consumerhelpline.gov.in · nalsa.gov.in</li>
+<li>Never asks for government IDs or bank credentials.</li>
+<li>For serious matters: consult a qualified advocate · NALSA free legal aid <b>15100</b> · National Consumer Helpline <b>1915</b></li></ul>
+<p class="big" style="margin-top:auto;color:#F59E0B">HAKKU — India runs on voice. Rights should too.</p>
+<div class="foot"><span>Legal Awareness Only</span><span>9 / 9</span></div></section>
+</body></html>

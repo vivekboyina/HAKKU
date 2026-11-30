@@ -1,0 +1,456 @@
+[
+  {
+    "id": "hurt",
+    "provision": "BNS §§114–115",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+    "scope": "offence",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Bodily pain, disease or infirmity can be hurt. Voluntarily causing hurt requires intent or knowledge and actual hurt.",
+    "aliases": [
+      "punched",
+      "punch",
+      "beat me",
+      "hit me",
+      "slapped",
+      "assault",
+      "కొట్టారు",
+      "కొట్టాడు",
+      "kottadu",
+      "kottaru",
+      "kottadam",
+      "voluntarily causing hurt",
+      "punched me",
+      "attacked me",
+      "physical attack",
+      "physical assault",
+      "కొట్టాడని",
+      "kotteru",
+      "kottindi"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "classification",
+    "provision": "BNSS First Schedule, BNS §115(2) entry",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf",
+    "scope": "offence",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "The central schedule lists ordinary voluntarily causing hurt under this entry as non-cognizable and bailable. Injury, means used and other alleged offences can change classification.",
+    "aliases": [
+      "punched",
+      "beat me",
+      "hit me",
+      "slapped",
+      "assault",
+      "కొట్టారు",
+      "కొట్టాడు",
+      "kottadu",
+      "kottaru",
+      "voluntarily causing hurt"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "grievous",
+    "provision": "BNS §116",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+    "scope": "offence",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Only listed categories qualify as grievous hurt. Examples include a fractured or dislocated bone or tooth and life-endangering hurt. A clinician's findings matter.",
+    "aliases": [
+      "broken tooth",
+      "broken bone",
+      "fracture",
+      "grievous hurt",
+      "ఎముక విరిగింది",
+      "emuka virigindi"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "threat",
+    "provision": "BNS §351(1)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+    "scope": "offence",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Criminal intimidation involves a threat of injury and intent to alarm or compel conduct. Assess what was said, its purpose and context.",
+    "aliases": [
+      "threat",
+      "threats",
+      "threatens",
+      "threatened",
+      "threatening",
+      "intimidation",
+      "బెదిరించారు",
+      "బెదిరిస్తే",
+      "బెదిరిస్తున్నాడు",
+      "bediristhe",
+      "bediriste",
+      "bediristunnadu",
+      "bedirinchadu"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "fir",
+    "provision": "BNSS §173",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf",
+    "scope": "procedure",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Information disclosing a cognizable offence can be given to a station irrespective of the place of occurrence, orally or electronically. Electronic information must be signed within three days. A copy is free to the informant or victim. The section allows a limited preliminary inquiry in specified cases.",
+    "aliases": [
+      "fir",
+      "zero fir",
+      "police complaint",
+      "register my complaint",
+      "police refuse",
+      "police refused",
+      "పోలీసులు ఫిర్యాదు",
+      "ఫిర్యాదు తీసుకో",
+      "complaint teesuko",
+      "police complaint ivvali"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "refusal",
+    "provision": "BNSS §173(4)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf",
+    "scope": "procedure",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "If the station refuses to record cognizable information, its substance can be sent in writing by post to the Superintendent of Police concerned. If satisfied it discloses a cognizable offence, the SP must investigate or direct investigation. Failing that, application may be made to the Magistrate.",
+    "aliases": [
+      "police refuse",
+      "police refused",
+      "refuse to register",
+      "refused to register",
+      "won't register",
+      "not registering",
+      "complaint teesukoledu",
+      "ఫిర్యాదు తీసుకోలేదు",
+      "ఫిర్యాదు తీసుకోకపోతే"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "nc",
+    "provision": "BNSS §174",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf",
+    "scope": "procedure",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "For a non-cognizable offence within the station's limits, the officer records the substance and refers the informant to the Magistrate. Investigation generally needs a Magistrate's order. A case with at least one cognizable offence is treated as cognizable.",
+    "aliases": [
+      "non cognizable",
+      "noncognizable",
+      "police refuse",
+      "police refused",
+      "register my complaint",
+      "police complaint",
+      "complaint teesukoledu",
+      "ఫిర్యాదు తీసుకోలేదు"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "video",
+    "provision": "BSA §63",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20063/1/a2023-47.pdf",
+    "scope": "evidence",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Admitting electronic computer output is subject to statutory conditions and certification requirements. A video alone does not establish admissibility or prove the allegation.",
+    "aliases": [
+      "video evidence",
+      "proof is a video",
+      "video proof",
+      "cctv footage",
+      "electronic evidence",
+      "digital evidence",
+      "video as proof",
+      "వీడియో సాక్ష్యం",
+      "వీడియో ఆధారం",
+      "video sakshyam"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "start",
+    "provision": "MHA commencement statement, Lok Sabha Q.1307",
+    "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf",
+    "scope": "transition",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "The three criminal laws commenced on 1 July 2024, except BNS 106(2) and its corresponding BNSS schedule entry. This describes the initial commencement only.",
+    "aliases": [
+      "new criminal laws",
+      "106(2)",
+      "commencement",
+      "new laws",
+      "july 2024"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "ipc",
+    "provision": "BNS §358",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+    "scope": "transition",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Repeal preserves prior IPC operation and liabilities for earlier conduct. Establish when the alleged act occurred.",
+    "aliases": [
+      "ipc",
+      "old law",
+      "penal code",
+      "before july 2024",
+      "transition"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "crpc",
+    "provision": "BNSS §531",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf",
+    "scope": "transition",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Appeals, applications, trials, inquiries and investigations already pending immediately before commencement generally continue under CrPC. The incident date alone does not determine procedure.",
+    "aliases": [
+      "crpc",
+      "pending investigation",
+      "pending trial",
+      "old procedure",
+      "transition"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "iea",
+    "provision": "BSA §170",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/20063/1/a2023-47.pdf",
+    "scope": "transition",
+    "effective_from": "2024-07-01",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "The Indian Evidence Act continues for applications, trials, inquiries, investigations, proceedings or appeals pending immediately before commencement.",
+    "aliases": [
+      "indian evidence act",
+      "pending trial",
+      "old evidence",
+      "transition"
+    ],
+    "date_source": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS03122024/1307.pdf"
+  },
+  {
+    "id": "rights",
+    "provision": "Constitution, Part III",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content",
+    "scope": "rights",
+    "effective_from": "1950-01-26",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Fundamental rights cover equality, freedom, protection against exploitation, freedom of religion, cultural and educational rights, and constitutional remedies. The particular right determines its beneficiaries and limits.",
+    "aliases": [
+      "fundamental rights",
+      "constitutional rights",
+      "ప్రాథమిక హక్కులు",
+      "ప్రాథమిక హక్కులు ఏమిటి",
+      "prathamika hakkulu",
+      "prathamik hakkulu"
+    ],
+    "date_source": "https://www.mea.gov.in/Images/pdf1/Part22.pdf"
+  },
+  {
+    "id": "arrest",
+    "provision": "Constitution, Article 22(1)–(3)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/19150/1/constitution_of_india.pdf",
+    "scope": "rights",
+    "effective_from": "1950-01-26",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "In ordinary arrest, the person must be informed of grounds as soon as possible and may consult and be defended by a lawyer of choice. Production before the nearest magistrate is required within 24 hours excluding necessary travel. These clauses exclude enemy aliens and preventive detention.",
+    "aliases": [
+      "arrest",
+      "arrested",
+      "detained",
+      "detention",
+      "అరెస్ట్",
+      "అరెస్టు",
+      "arest"
+    ],
+    "date_source": "https://www.mea.gov.in/Images/pdf1/Part22.pdf"
+  },
+  {
+    "id": "consumer",
+    "provision": "Consumer Protection Act 2019, §39",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15256/1/a2019-35.pdf",
+    "scope": "civil",
+    "effective_from": "2020-07-20",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Where a defect is established, the District Commission can order remedies including removing the defect, replacement or return of the price. A refund is not automatic.",
+    "aliases": [
+      "defective",
+      "faulty product",
+      "fake product",
+      "refund",
+      "consumer rights",
+      "పాడైన వస్తువు",
+      "లోపభూయిష్ట",
+      "refund kavali",
+      "product baledu"
+    ],
+    "date_source": "https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf"
+  },
+  {
+    "id": "rti",
+    "provision": "Right to Information Act 2005, §6",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/6926/1/the_right_to_information_act%2C_2005.pdf",
+    "scope": "civil",
+    "effective_from": "2005-10-12",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Request information in writing or electronically in English, Hindi or the official language of the area. Specify the records sought. An applicant need not give a reason.",
+    "aliases": [
+      "rti",
+      "right to information",
+      "సమాచార హక్కు",
+      "samachara hakku"
+    ],
+    "date_source": "https://www.mea.gov.in/rti-faq.htm"
+  },
+  {
+    "id": "work",
+    "provision": "Workplace Sexual Harassment Act 2013, §9",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/5561/1/sexual_harassment.pdf",
+    "scope": "civil",
+    "effective_from": "2013-12-09",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "An aggrieved woman may complain in writing to the Internal Committee or, where applicable, the Local Committee. The committee must provide reasonable help if she cannot make a written complaint.",
+    "aliases": [
+      "workplace harassment",
+      "workplace sexual harassment",
+      "sexual harassment at work",
+      "posh",
+      "ఆఫీసులో లైంగిక వేధింపులు",
+      "office lo sexual harassment"
+    ],
+    "date_source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=101777"
+  },
+  {
+    "id": "domestic",
+    "provision": "Protection of Women from Domestic Violence Act 2005, §12",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/6845/1/domviolence.pdf",
+    "scope": "civil",
+    "effective_from": "2006-10-26",
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "An aggrieved woman, a Protection Officer or someone acting on her behalf may apply to a Magistrate for relief under the Act. Establish the domestic relationship and circumstances.",
+    "aliases": [
+      "domestic violence",
+      "husband beats",
+      "partner violence",
+      "గృహ హింస",
+      "gruha himsa"
+    ],
+    "date_source": "https://wcd.py.gov.in/sites/default/files/domestic-violence-rules.pdf"
+  },
+  {
+    "id": "aid",
+    "provision": "Legal Services Authorities Act 1987, §12 · NALSA FAQ",
+    "url": "https://nalsa.gov.in/faqs/",
+    "scope": "service",
+    "effective_from": null,
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Eligibility categories include women, children, people in custody and members of Scheduled Castes or Scheduled Tribes. A legal services authority can assess eligibility for assistance.",
+    "aliases": [
+      "legal aid",
+      "free lawyer",
+      "free legal help",
+      "ఉచిత న్యాయ సహాయం",
+      "uchita nyaya sahayam"
+    ]
+  },
+  {
+    "id": "emergency",
+    "provision": "MHA Emergency Response Support System",
+    "url": "https://www.mha.gov.in/emergency-response-support-system-erss",
+    "scope": "service",
+    "effective_from": null,
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Call 112 for urgent emergency assistance in India, including police, medical or fire response.",
+    "aliases": [
+      "immediate danger",
+      "emergency",
+      "attacking me now",
+      "unsafe right now",
+      "అత్యవసర",
+      "pramadam",
+      "still attacking",
+      "in danger",
+      "help right now",
+      "attacker is here"
+    ]
+  },
+  {
+    "id": "cyber",
+    "provision": "MHA cybercrime reporting, Rajya Sabha Q.1338",
+    "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2026-pdfs/RS11022026/1338.pdf",
+    "scope": "service",
+    "effective_from": null,
+    "verified_on": "2026-11-30",
+    "verification": "Summary checked against the cited official text",
+    "summary": "Report cybercrime through the National Cyber Crime Reporting Portal. For urgent financial cyber fraud reporting and assistance call 1930. Recovery is not assured.",
+    "aliases": [
+      "cybercrime",
+      "cyber crime",
+      "online fraud",
+      "upi fraud",
+      "online scam",
+      "cyber fraud",
+      "bank scam",
+      "సైబర్ మోసం",
+      "online mosam"
+    ]
+  },
+  {
+    "id": "preserve",
+    "provision": "National Cyber Crime Reporting Portal, citizen manual",
+    "url": "https://cybercrime.gov.in/UploadMedia/MHA-CitizenManualReportOtherCyberCrime-v10.pdf",
+    "scope": "service",
+    "effective_from": null,
+    "verified_on": "2026-11-30",
+    "verification": "Checked the manual's original-evidence note and transaction details field",
+    "summary": "For a cyber complaint, preserve original messages, emails, contact numbers and screenshots. Retain transaction references for financial fraud. These are practical preservation steps.",
+    "aliases": [
+      "cyber evidence",
+      "online fraud",
+      "upi fraud",
+      "preserve chats",
+      "fraud screenshots",
+      "సైబర్ మోసం",
+      "online mosam"
+    ]
+  }
+]

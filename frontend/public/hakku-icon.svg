@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0F172A"/>
+  <circle cx="32" cy="28" r="12" stroke="#F59E0B" stroke-width="3" fill="none"/>
+  <path d="M26 28 L30 32 L38 24" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 44 C20 38 26 35 32 35 C38 35 44 38 44 44" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <text x="32" y="56" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="7" font-weight="800">HAKKU</text>
+</svg>
+
