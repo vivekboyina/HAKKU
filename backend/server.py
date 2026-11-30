@@ -217,7 +217,7 @@ if __name__ == "__main__":
             parser.exit(0)
 
     try:
-        server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+        server = ThreadingHTTPServer((os.getenv("HOST", "127.0.0.1"), port), Handler)
     except OSError as exc:
         if exc.errno != errno.EADDRINUSE and getattr(exc, "winerror", None) != 10048:
             raise
