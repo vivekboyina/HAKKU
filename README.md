@@ -1,83 +1,107 @@
-
 # 🛡️ HAKKU
 
 ### Your Voice. Your Rights. Your HAKKU.
 
-A voice-first AI-powered legal awareness assistant designed to make Indian rights and legal information accessible to everyday citizens.
+A voice-first AI-powered legal awareness assistant designed to make Indian legal information and rights accessible to everyday citizens.
 
 **Scaler × Wispr Flow Hackathon 2026 — Round 2**
 
 **Theme:** Everyday Access for All
 
+![React](https://img.shields.io/badge/React-Frontend-61DAFB)
+![Python](https://img.shields.io/badge/Python-Backend-3776AB)
+![Groq](https://img.shields.io/badge/Groq-AI-orange)
+![Docker](https://img.shields.io/badge/Docker-Verified-2496ED)
+![Render](https://img.shields.io/badge/Render-Deployed-46E3B7)
+![Status](https://img.shields.io/badge/Status-Working_Prototype-success)
+
 ---
 
-## 🌐 Live Demo
+## 🌐 Project Links
 
-- **Live Application:** https://hakku-53ot.onrender.com/
-- **GitHub Repository:** https://github.com/vivekboyina/HAKKU
-- **YouTube Demo:** Coming soon
+| Resource | Link |
+|---|---|
+| Live Application | [Open HAKKU](https://hakku-53ot.onrender.com/) |
+| YouTube Demo | [Watch Demo Video](https://youtu.be/4261LSIKe_A) |
+| GitHub Repository | [View Source Code](https://github.com/vivekboyina/HAKKU) |
 
-The live application is hosted on Render's free tier. The first request may take longer if the server is inactive.
+The demonstration video showcases the working local prototype and introduces the public deployment.
+
+The live application is hosted on Render's free tier. Initial requests may take longer after periods of inactivity.
+
+---
+
+## 🎥 Demo Video
+
+[![HAKKU Demo Video](https://img.youtube.com/vi/4261LSIKe_A/0.jpg)](https://youtu.be/4261LSIKe_A)
+
+Click the image above to watch the HAKKU demonstration.
 
 ---
 
 ## 🚀 Quick Start — Docker
 
-HAKKU is designed to launch without requiring any secret API keys.
+HAKKU supports application startup without requiring secret API keys or a `.env` file.
 
 ### Prerequisites
 
 - Docker
 - Docker Compose
+- Internet connection for the initial build
 
-### Start the application
-
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/vivekboyina/HAKKU.git
 cd HAKKU
 ```
 
-Run:
+### Start the application
 
 ```bash
 docker compose up --build
 ```
 
-Open the application:
+### Open HAKKU
 
-**http://localhost:3000**
+Visit:
 
-### No API key required for startup
+http://localhost:3000
 
-The main application and self-guided legal tools are designed to work without a `.env` file or secret API keys.
+The Docker build and application startup were successfully tested on Windows using Docker Desktop with WSL 2.
 
-AI-powered chat requires a Groq API key. If no key is configured, the application displays a configuration message.
+### Startup Without API Keys
 
-### Optional: Enable AI chat
+No API key is required to build or launch the application.
 
-Copy the root `.env.example` file to `.env`.
+The interface and self-guided legal workflows are designed to remain accessible without AI credentials.
 
-Configure:
+AI-powered conversations require a configured Groq API key. Without one, the application provides a configuration message.
+
+### Optional — Enable AI Conversations
+
+Copy `.env.example` to a new file named `.env` in the project root.
+
+Add your Groq API key:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Restart the application:
-
-```bash
-docker compose up --build
-```
-
-Get a Groq API key at:
+Obtain an API key from:
 
 https://console.groq.com/keys
 
-Never commit your actual API key to GitHub.
+Restart the application:
 
-### Stop the application
+```bash
+docker compose down
+docker compose up --build
+```
+
+Never upload or commit your actual API key to GitHub.
+
+### Stop the Application
 
 ```bash
 docker compose down
@@ -85,37 +109,45 @@ docker compose down
 
 ---
 
-## 🎯 The Problem
+## 🎯 Problem Statement
 
-Many Indian citizens struggle to understand their rights when dealing with consumer disputes, police interactions, financial agreements and other everyday legal situations.
+Understanding legal rights can be challenging for ordinary citizens.
 
-Existing legal information is often:
+People often encounter difficulties when dealing with:
 
-- Difficult to understand.
-- Scattered across government websites.
-- Written using complicated legal terminology.
-- Difficult to access during urgent situations.
-- Inaccessible to people who face reading or typing barriers.
+- Consumer disputes.
+- Police interactions.
+- Rental and financial agreements.
+- Defective products.
+- Hidden charges.
+- Complaint procedures.
+- Unfamiliar legal terminology.
 
-HAKKU aims to make legal awareness more accessible through natural voice conversations.
+Legal information is frequently distributed across multiple sources and can be difficult to understand.
+
+These challenges create additional barriers for people who struggle with reading, typing or navigating complex websites.
+
+HAKKU addresses this problem through an accessible, voice-first experience.
 
 ---
 
-## 💡 The Solution
+## 💡 Proposed Solution
 
-HAKKU allows users to explain their situation by speaking naturally instead of searching through complicated legal documents or filling out multiple forms.
+HAKKU enables users to describe everyday legal situations in natural language and receive understandable guidance.
 
-The assistant provides:
+Instead of requiring users to search through lengthy legal documents, HAKKU brings conversational AI, selected legal knowledge and guided workflows into a single interface.
 
-- Practical next steps.
-- Relevant legal information.
-- Official legal source references.
-- Evidence preservation guidance.
-- Contextual follow-up conversations.
-- Complaint drafting assistance.
-- Self-guided legal workflows.
+The application helps users:
 
-HAKKU focuses on helping people understand their options before, during and after difficult situations.
+- Understand their rights.
+- Identify possible next steps.
+- Find relevant official resources.
+- Preserve important evidence.
+- Prepare complaint drafts.
+- Ask contextual follow-up questions.
+- Listen to responses through audio playback.
+
+HAKKU focuses on legal awareness before, during and after difficult situations.
 
 ---
 
@@ -123,37 +155,36 @@ HAKKU focuses on helping people understand their options before, during and afte
 
 | Feature | Description |
 |---|---|
-| Voice Input | Speak questions naturally using a microphone |
-| AI Assistant | Genuine AI responses powered by Groq |
-| Voice Output | Listen to AI-generated guidance |
+| Voice Input | Ask questions using a microphone |
+| AI Assistant | Conversational responses powered by Groq |
+| Voice Output | Listen to generated responses |
 | Audio Controls | Play, pause, resume, stop and restart |
-| Legal RAG | Retrieves relevant records from a local legal knowledge base |
-| Official References | Links to relevant official legal documents |
-| Conversation Memory | Understands contextual follow-up questions |
-| Complaint Drafting | Helps prepare editable complaint drafts |
+| Conversation Memory | Context-aware follow-up conversations |
+| Legal RAG | Retrieval from a curated local legal knowledge base |
+| Official References | Relevant official legal sources when available |
+| Reference Validation | Checks generated legal references |
+| Complaint Assistance | Generates editable complaint drafts |
 | Guided Workflows | Before, During and After assistance |
-| Markdown Rendering | Readable and structured AI responses |
+| Markdown Rendering | Structured and readable responses |
+| Multilingual Options | Experimental Telugu and Tanglish support |
 | Responsive Interface | Designed for desktop and mobile browsers |
-
-### Language Support
-
-English is the primary tested language for the Round 2 prototype.
-
-Telugu and Tanglish options are experimental. More reliable regional-language support is planned for future development.
+| Docker Support | Reproducible application startup |
 
 ---
 
 ## 🎙️ Voice-First Experience
 
-The primary interaction with HAKKU is through voice.
+Voice is the primary interaction method in HAKKU.
+
+### How It Works
 
 1. Open the application.
-2. Select English.
-3. Activate the microphone.
-4. Explain your situation naturally.
-5. Receive AI-powered legal awareness guidance.
-6. Listen to the response.
-7. Ask follow-up questions using voice.
+2. Select a supported language.
+3. Click the microphone button.
+4. Describe your situation naturally.
+5. Receive AI-generated legal awareness guidance.
+6. Listen to the response using audio playback.
+7. Continue asking questions within the same conversation.
 
 ### Example Conversation
 
@@ -163,7 +194,7 @@ I bought a defective mobile phone, but the shopkeeper is refusing to give me a r
 
 **HAKKU:**
 
-Provides practical consumer complaint guidance and relevant official references.
+Provides general consumer grievance guidance, possible next steps and relevant official resources when supported by the knowledge base.
 
 **User:**
 
@@ -171,25 +202,34 @@ What if I don't have the original purchase bill?
 
 **HAKKU:**
 
-Uses the previous conversation context to explain alternative evidence and possible next steps.
+Uses the previous conversation context to discuss alternative evidence and possible next steps.
+
+**User:**
+
+Can you draft a complaint letter to the shopkeeper?
+
+**HAKKU:**
+
+Helps prepare an editable complaint draft.
 
 ---
 
-## 🔄 Before, During & After
+## 🔄 Before, During and After
 
 ### BEFORE — Prevention
 
-Understand your rights before making important decisions.
+Understand important considerations before making decisions.
 
 - Vehicle purchases.
 - Rental agreements.
 - Consumer purchases.
 - Document verification.
 - Hidden charges.
+- General rights awareness.
 
 ### DURING — Guidance
 
-Understand your options during difficult situations.
+Explore possible actions when facing difficult situations.
 
 - Police interactions.
 - Consumer disputes.
@@ -199,29 +239,30 @@ Understand your options during difficult situations.
 
 ### AFTER — Resolution
 
-Understand possible next steps after an incident.
+Explore possible next steps following an incident.
 
 - Complaint preparation.
-- Consumer grievance guidance.
+- Consumer grievance procedures.
 - Evidence organization.
 - Legal aid information.
-- Official authority references.
+- Relevant official authorities.
 
 ---
 
 ## 👥 Target Users
 
-HAKKU is designed for everyday Indian citizens, including:
+HAKKU is designed for everyday Indian citizens, especially:
 
 - Students.
 - Consumers and online shoppers.
 - Tenants.
 - Vehicle buyers.
 - Employees and job seekers.
-- People unfamiliar with legal procedures.
-- Individuals who face reading or typing barriers.
+- First-time users of legal services.
+- Individuals unfamiliar with their legal rights.
+- People experiencing reading or typing barriers.
 
-The initial focus is on English-speaking users, with planned expansion into Telugu, Tanglish and other Indian languages.
+The initial prototype focuses on English-speaking users, with future expansion into regional Indian languages.
 
 ---
 
@@ -232,130 +273,190 @@ The initial focus is on English-speaking users, with planned expansion into Telu
 | Frontend | React, Vite, Tailwind CSS |
 | Backend | Python |
 | AI Provider | Groq |
-| AI Model | GPT-OSS 120B |
-| Legal Retrieval | Lightweight local RAG |
-| Knowledge Storage | JSON |
-| Voice Recognition | Web Speech API / Groq Whisper |
+| AI Model | OpenAI GPT-OSS 120B |
+| Model Identifier | openai/gpt-oss-120b |
+| Legal Retrieval | Retrieval-Augmented Generation (RAG) |
+| Knowledge Storage | Local JSON files |
+| Voice Recognition | Web Speech API / optional Groq Whisper |
 | Voice Output | Web Speech Synthesis API |
 | Containerization | Docker and Docker Compose |
 | Hosting | Render |
 | Version Control | Git and GitHub |
-| Testing | Python unittest |
+| Backend Testing | Python unittest |
 
 ---
 
 ## ⚙️ System Architecture
 
-    User Voice / Text
-            |
-            v
-    React Frontend
-            |
-            v
-    Python Backend
-            |
-            v
-    Local Legal Knowledge Retrieval
-            |
-            v
-    Relevant Legal Context + Conversation History
-            |
-            v
-    Groq AI (GPT-OSS 120B)
-            |
-            v
-    Reference Validation
-            |
-            v
-    Formatted Response + Voice Playback
+```text
+          User Voice / Text
+                  |
+                  v
+          React Frontend
+                  |
+                  v
+           Python Backend
+                  |
+                  v
+      Local Legal Knowledge Retrieval
+                  |
+                  v
+       Relevant Legal Context
+       + Conversation History
+                  |
+                  v
+        Groq AI — GPT-OSS 120B
+                  |
+                  v
+         Reference Validation
+                  |
+                  v
+         Formatted AI Response
+                  |
+                  v
+        Text and Voice Playback
+```
 
-The retrieval system selects a small number of relevant legal records rather than sending the complete knowledge database with every AI request.
+The retrieval system selects relevant records from the local legal knowledge base before generating responses.
 
-This helps reduce unnecessary token usage and improves source transparency.
+This approach aims to:
+
+- Improve source transparency.
+- Reduce unnecessary token consumption.
+- Limit unsupported legal references.
+- Improve contextual relevance.
+- Reduce dependence on external databases.
 
 ---
 
-## 🔌 Dependencies & Fallback Strategy
+## 📚 Legal Knowledge Base
 
-HAKKU uses external services selectively to reduce operating costs and dependency risks.
+HAKKU uses a curated collection of selected Indian legal information and official references.
+
+Selected coverage includes:
+
+- Bharatiya Nyaya Sanhita (BNS).
+- Bharatiya Nagarik Suraksha Sanhita (BNSS).
+- Constitution of India.
+- Consumer protection laws.
+- Police complaint procedures.
+- Legal aid information.
+- Emergency assistance.
+
+### Reference Validation
+
+AI-generated legal references are checked against available legal records.
+
+When necessary, the system permits a limited corrective generation attempt.
+
+If reliable references cannot be established, the assistant aims to provide cautious general guidance rather than inventing legal provisions.
+
+The knowledge base is limited in scope and does not cover every Indian law, state amendment or judicial decision.
+
+Official references do not guarantee that every AI-generated legal interpretation is accurate.
+
+---
+
+## 🌍 Language Support
+
+| Language | Prototype Status |
+|---|---|
+| English | Primary tested language |
+| Telugu | Experimental |
+| Tanglish | Experimental |
+| Other Indian languages | Planned |
+
+The Round 2 demonstration primarily focuses on English.
+
+Improving regional-language accuracy and accessibility is a major future development goal.
+
+---
+
+## 🔌 Dependencies and Fallback Strategy
 
 | Dependency | Purpose | Fallback |
 |---|---|---|
-| Groq | AI response generation | Self-guided legal tools remain available |
-| GPT-OSS 120B | Conversational reasoning | Configurable compatible AI provider |
-| Browser Speech API | Voice recognition | Text input |
-| Groq Whisper | Optional cloud transcription | Browser speech recognition or text |
-| Speech Synthesis | Audio playback | Written responses |
+| Groq API | AI conversations | Self-guided legal workflows |
+| GPT-OSS 120B | Response generation | Evaluate compatible alternative models |
+| Web Speech API | Browser voice input | Manual text input |
+| Groq Whisper | Optional cloud transcription | Browser recognition or text |
+| Speech Synthesis API | Voice playback | Written responses |
 | Render | Public hosting | Local Docker deployment |
-| Local JSON knowledge base | Legal retrieval | No external database service required |
+| Local JSON Knowledge Base | Legal retrieval | No external database required |
 
-If AI services become unavailable or expensive, HAKKU can continue offering its existing self-guided legal workflows.
+If AI services become unavailable or expensive, the existing guided workflows provide an alternative to AI-generated conversations.
 
-The configurable AI provider architecture also allows compatible alternatives to be evaluated in future versions.
+Future versions may evaluate additional AI providers and locally hosted models to reduce external dependency.
 
 ---
 
 ## 📁 Project Structure
 
-    HAKKU/
-    ├── backend/
-    │   ├── knowledge/
-    │   ├── config.py
-    │   ├── conversations.py
-    │   ├── provider.py
-    │   ├── server.py
-    │   └── .env.example
-    ├── frontend/
-    │   ├── src/
-    │   ├── public/
-    │   └── package.json
-    ├── tests/
-    ├── pitch-deck/
-    ├── Dockerfile
-    ├── docker-compose.yml
-    ├── .dockerignore
-    ├── .env.example
-    ├── .gitignore
-    ├── README.md
-    ├── TESTING.md
-    └── DEMO_SCRIPT.md
+```text
+HAKKU/
+│
+├── backend/
+│   ├── knowledge/
+│   ├── config.py
+│   ├── conversations.py
+│   ├── provider.py
+│   ├── server.py
+│   └── .env.example
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── tests/
+├── pitch-deck/
+│
+├── Dockerfile
+├── docker-compose.yml
+├── .dockerignore
+├── .env.example
+├── .gitignore
+├── README.md
+├── TESTING.md
+└── DEMO_SCRIPT.md
+```
 
 ---
 
 ## 💻 Local Development Without Docker
 
-### Prerequisites
+### Requirements
 
 - Python 3.13
-- Node.js 22 or newer
+- Node.js 22
 - npm
-- Optional Groq API key
-- Browser with microphone permissions
+- Groq API key for AI conversations
+- Browser with microphone support
 
 ### Terminal 1 — Backend
+
+From the project root:
 
 ```powershell
 cd backend
 py .\server.py
 ```
 
-The backend runs on:
+The backend runs at:
 
 http://localhost:8787
 
-To enable AI chat and verify live generation:
+To configure the Groq API key privately and verify AI connectivity:
 
 ```powershell
 py .\server.py --prompt-key --check-ai --serve
 ```
 
-Enter your Groq API key privately when prompted.
-
 Stop any previously running backend before executing this command.
 
 ### Terminal 2 — Frontend
 
-From the project root:
+Open another terminal from the project root:
 
 ```powershell
 cd frontend
@@ -367,56 +468,73 @@ Open:
 
 http://localhost:5173
 
-Allow microphone permissions when prompted.
+Allow microphone access when requested by the browser.
 
 ---
 
-## 📚 Legal Knowledge
+## ☁️ Public Deployment
 
-HAKKU uses a curated local knowledge base containing selected Indian legal provisions, applicability information and official source links.
+HAKKU is deployed on Render.
 
-Selected coverage includes:
+**Live URL:**
 
-- Bharatiya Nyaya Sanhita (BNS).
-- Bharatiya Nagarik Suraksha Sanhita (BNSS).
-- Constitution of India.
-- Consumer protection laws.
-- Police complaint procedures.
-- Legal aid.
-- Emergency assistance.
+https://hakku-53ot.onrender.com/
 
-The knowledge base is intentionally limited for the prototype.
+### Build Command
 
-It does not comprehensively cover all Indian legislation, state amendments, historical laws or judicial decisions.
+```bash
+cd frontend && npm ci --include=dev && npm run build
+```
 
-Official references improve transparency but do not guarantee that every AI-generated legal interpretation is correct.
+### Start Command
+
+```bash
+python backend/server.py
+```
+
+### Environment Variables
+
+| Variable | Value |
+|---|---|
+| GROQ_API_KEY | Private Groq API credential |
+| AI_MODEL | openai/gpt-oss-120b |
+| HOST | 0.0.0.0 |
+| NODE_VERSION | 22 |
+
+API credentials are configured privately through the hosting environment.
+
+The public deployment has been manually tested with successful Groq API responses.
+
+If an older browser session experiences issues, try refreshing the page or starting a new browser session.
 
 ---
 
-## 🔒 Privacy & Security
+## 🔒 Privacy and Security
 
-- API credentials are handled server-side.
-- Secret keys must never be committed to GitHub.
-- Conversations are temporarily stored in server memory.
-- Users should avoid sharing sensitive personal information.
-- Recent conversation context is sent to the configured AI provider.
-- Cloud transcription sends audio to the configured speech provider.
+- AI credentials are managed by the backend.
+- Actual API keys must not be committed to the repository.
+- Conversation history is temporarily maintained in server memory.
+- Relevant conversation context may be sent to the configured AI provider.
+- Optional cloud transcription may transmit audio to the speech provider.
 - HAKKU does not automatically submit complaints.
-- Conversation history may be lost when the server restarts.
+- Conversation history may be lost after server restarts.
+- Users should avoid sharing passwords, identification numbers or sensitive personal information.
 
-This is a hackathon prototype, not a production-grade legal service.
+HAKKU is a hackathon prototype and has not undergone a comprehensive production security audit.
 
 ---
 
 ## 🧪 Testing
 
-Run backend tests from the project root:
+### Backend Tests
+
+From the project root:
 
 ```powershell
 py -m unittest discover -s tests -v
 ```
 
-Build the frontend:
+### Frontend Build
 
 ```powershell
 cd frontend
@@ -424,46 +542,68 @@ npm.cmd ci
 npm.cmd run build
 ```
 
-### Manual Testing
+### Docker Verification
 
-- Application startup without API keys.
-- Docker startup on port 3000.
-- English voice input.
-- Genuine AI response generation.
-- Contextual follow-up questions.
-- Legal knowledge retrieval.
-- Official source references.
+```bash
+docker compose up --build
+```
+
+Open:
+
+http://localhost:3000
+
+### Confirmed Manual Testing
+
+- [x] Docker image build.
+- [x] Docker application startup.
+- [x] Application access through port 3000.
+- [x] Startup without a configured Groq API key.
+- [x] Local Groq AI integration.
+- [x] English voice interaction.
+- [x] Contextual follow-up conversations.
+- [x] Public Render deployment.
+- [x] Successful hosted Groq API requests.
+- [x] Demo video recorded and uploaded.
+
+### Additional Testing Areas
+
+- Legal answer accuracy.
+- Citation coverage.
+- Regional-language consistency.
 - Audio playback controls.
-- Conversation history.
-- Error handling.
-
-Live AI testing requires a configured Groq API key.
+- Missing-key error handling.
+- Cross-browser compatibility.
+- Public API rate limiting.
+- Accessibility testing.
 
 See `TESTING.md` for additional testing procedures.
 
 ---
 
-## 📈 Launch Plan
+## 📈 Launch Strategy
 
-### Phase 1 — Initial Users
+### Phase 1 — Initial Validation
 
 - Introduce HAKKU to students and local consumers.
-- Collect feedback on common legal-awareness questions.
-- Test voice accessibility and response usefulness.
+- Collect feedback about common legal problems.
+- Evaluate voice accessibility.
+- Measure response usefulness.
+- Identify gaps in the legal knowledge base.
 
 ### Phase 2 — Regional Expansion
 
 - Improve Telugu and Tanglish support.
 - Expand frequently requested legal topics.
 - Conduct legal accuracy reviews.
-- Collaborate with campus legal-awareness communities.
+- Explore collaboration with campus legal-awareness communities.
 
 ### Phase 3 — Wider Accessibility
 
-- Support additional Indian languages.
-- Introduce document assistance.
-- Expand verified legal knowledge.
-- Explore partnerships with legal-aid organizations and civic communities.
+- Introduce additional Indian languages.
+- Expand verified legal resources.
+- Improve document assistance.
+- Explore partnerships with legal-aid organizations.
+- Develop more reliable and scalable infrastructure.
 
 ---
 
@@ -471,60 +611,96 @@ See `TESTING.md` for additional testing procedures.
 
 ### Round 2 Prototype
 
-- [x] Groq-powered AI conversations
-- [x] English voice input
-- [x] Contextual follow-up questions
-- [x] Local legal knowledge retrieval
-- [x] Official source references
-- [x] Voice output
-- [x] Audio playback controls implemented
-- [x] Before, During and After workflows
-- [x] GitHub repository
-- [x] Public Render deployment
-- [ ] Final Docker startup verification
-- [ ] Final playback verification
+- [x] Voice-first interface.
+- [x] Groq-powered conversations.
+- [x] Contextual conversation memory.
+- [x] Local legal knowledge retrieval.
+- [x] Legal reference validation.
+- [x] Voice output.
+- [x] Audio playback controls implemented.
+- [x] Before, During and After workflows.
+- [x] Public GitHub repository.
+- [x] Public Render deployment.
+- [x] Docker startup verification.
+- [x] YouTube demonstration.
 
 ### Future Development
 
-- [ ] Reliable Telugu and Tanglish responses
-- [ ] Automatic language detection
-- [ ] Expanded verified legal knowledge
-- [ ] Improved legal accuracy validation
-- [ ] Public API rate limiting
-- [ ] Additional Indian languages
-- [ ] Document scanning and OCR
-- [ ] Persistent case management
-- [ ] Legal-aid partnerships
+- [ ] Improved legal reasoning accuracy.
+- [ ] More comprehensive legal knowledge.
+- [ ] Reliable Telugu and Tanglish responses.
+- [ ] Additional Indian languages.
+- [ ] Automatic language detection.
+- [ ] Document scanning and OCR.
+- [ ] Persistent case management.
+- [ ] Advanced privacy protections.
+- [ ] Public API rate limiting.
+- [ ] Professional legal review.
+- [ ] Legal-aid partnerships.
+- [ ] Production-ready infrastructure.
 
 ---
 
-## 🌍 Vision
+## ⚠️ Current Limitations
 
-To make legal awareness accessible to every Indian citizen, regardless of language, technical knowledge or familiarity with the legal system.
+HAKKU is a working hackathon prototype, not a finished commercial product.
 
-HAKKU aims to help citizens understand their rights, make informed decisions and take appropriate next steps with greater confidence.
+Current limitations include:
+
+- AI responses may be incomplete or inaccurate.
+- Legal knowledge coverage is limited.
+- Some generated references may fail validation.
+- Regional-language support remains experimental.
+- Voice functionality depends on browser support.
+- AI conversations require internet access and a configured provider.
+- Free-tier hosting may experience cold starts.
+- Comprehensive legal and security audits have not yet been completed.
+
+These limitations will guide future development.
 
 ---
 
-## ⚠️ Disclaimer
+## 🌍 Our Vision
 
-HAKKU is an experimental AI-powered legal-awareness assistant.
+Legal awareness should not be limited by language, technical knowledge or the ability to understand complicated documents.
+
+HAKKU aims to reduce these barriers by giving citizens an approachable way to understand their rights through natural conversation.
+
+The long-term vision is to create an inclusive legal-awareness platform accessible to people across India.
+
+---
+
+## ⚖️ Disclaimer
+
+HAKKU provides general legal awareness and educational information.
 
 It is not a lawyer, does not provide formal legal representation and is not a substitute for professional legal advice.
 
-AI-generated responses may contain inaccurate or incomplete information. Important legal information should be verified with official authorities or qualified advocates.
+AI-generated information may be inaccurate, incomplete or outdated.
+
+Users should verify important legal information with official authorities or qualified legal professionals before taking action.
 
 ---
 
-## 🏆 Hackathon
+## 🏆 Hackathon Submission
 
-**Scaler × Wispr Flow Hackathon 2026**
+**Event:** Scaler × Wispr Flow Hackathon 2026
 
-**Round:** 2
+**Round:** Round 2
 
 **Theme:** Everyday Access for All
 
-HAKKU demonstrates how voice-first technology can reduce barriers to accessing everyday legal information.
+**Project:** HAKKU
+
+**Category:** Voice AI, Accessibility and Legal Awareness
+
+**Submission Resources:**
+
+- GitHub: https://github.com/vivekboyina/HAKKU
+- Demo Video: https://youtu.be/4261LSIKe_A
+- Live Application: https://hakku-53ot.onrender.com/
+
+HAKKU demonstrates how voice-first technology can reduce barriers to understanding everyday legal information.
 
 ---
 
@@ -536,4 +712,10 @@ GitHub: https://github.com/vivekboyina
 
 ---
 
-### Know Your Rights. Speak With Confidence.
+<p align="center">
+  <strong>HAKKU — Your Voice. Your Rights. Your HAKKU.</strong>
+</p>
+
+<p align="center">
+  Know Your Rights. Speak With Confidence.
+</p>
